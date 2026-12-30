@@ -1,1 +1,1 @@
-# C_elab_SRM
+# ML_mini_projects
